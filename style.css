@@ -1,0 +1,142 @@
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    margin-top: 20px;
+}
+.attribution a { color: hsl(228, 45%, 44%); }
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+
+body{
+    background-color: hsl(30, 54%, 90%);
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+.card{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    padding: 20px;
+    width: 375px;
+    height: 885px;
+    margin-top: 50px;
+}
+img{
+    border-radius: 10px;
+    width: 375px;
+}
+.title{
+    font-size: 23px;
+    font-family: "Young Serif", serif;
+    font-style: normal;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+p{
+    font-size: 9.5px;
+    font-family: "Outfit", sans-serif;
+    color: hsl(30, 10%, 34%);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.prep{
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 10px;
+    padding: 10px 0px 3px 10px;
+    font-family: "Outfit", sans-serif;
+}
+.prep-title{
+    color: hsl(332, 51%, 32%);
+    font-weight: bolder;
+    font-size: 14px;
+    margin-left: 10px;
+}
+.prep-time{
+    color: hsl(30, 10%, 34%);
+    margin-left: 25px;
+    padding: 0px;
+    font-size: 10px;
+    font-family: "Outfit", sans-serif;
+}
+small{
+    font-weight: bold;
+    margin-left: 0px;
+    font-size: 10px;
+}
+.ingred-title{
+    font-family: "Young Serif", serif;
+    color: hsl(14, 45%, 36%);
+    margin-top: 10px;
+}
+.ingredients{
+    color: hsl(30, 10%, 34%);
+    margin-top: 8px;
+    padding: 0px;
+    font-size: 10px;
+    font-family: "Outfit", sans-serif;
+    margin-left: 17px;
+}
+li{
+    padding: 0px 0px 5px 6px;
+    
+}
+.instruct-title{
+    font-family: "Young Serif", serif;
+    color: hsl(14, 45%, 36%);
+    margin-top: 10px;
+}
+.instructions{
+    color: hsl(30, 10%, 34%);
+    margin-top: 8px;
+    padding: 0px;
+    font-size: 10px;
+    font-family: "Outfit", sans-serif;
+    font-size: 9.5px;
+    margin-left: 13px;
+}
+.nutri-title{
+    font-family: "Young Serif", serif;
+    color: hsl(14, 45%, 36%);
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.nutri-description p{
+    margin-bottom: 5px;
+}
+table{
+    color: hsl(30, 10%, 34%);
+    margin-left: 15px;
+    padding: 0px;
+    font-size: 9.5px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 450;
+    border-collapse: collapse;
+    width: 90%;
+    margin-top: 0px;
+}
+.red{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    margin: 0px;
+}
+.last{
+    border-bottom: none;
+}
+tr.last td{
+    border-bottom: none;
+}
+hr{
+    border-top: hsl(30, 18%, 87%);
+}
+ol li::marker,ul li::marker {
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+
+
